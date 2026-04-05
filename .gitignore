@@ -1,0 +1,23 @@
+# Dataset files (downloaded via Roboflow)
+datasets/
+
+# Model weights and training outputs
+runs/
+*.pt
+
+# Env files
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo 
+*.ipynb_checkpoints
+
+# HuggingFace Cache
+.cache/
+
+# Cursor 
+.cursor/
+
+# 
